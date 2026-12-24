@@ -1,24 +1,47 @@
-My First GitHub Project
-Introduction
+Assignment 1: Agile Fundamentals and Team Setup
+Project Name
 
-Hello! Welcome to my first GitHub project.
+Student Management System
 
-About This Project
+Topic
 
-This repository is created to learn GitHub and understand its features.
+To learn the concepts of Agile and establish an effective team collaboration workflow.
+
+Project Description
+
+The Student Management System is a mini web-based project designed to manage student information efficiently.
+
+It helps to store, organize, and manage student records.
 
 Objectives
-To learn GitHub.
-To create a repository.
-To understand README files.
-To learn how to upload files.
+To understand Agile methodology.
+To learn the Agile Manifesto and its 12 principles.
+To develop teamwork and collaboration skills.
+To understand GitHub repository management.
+To learn branching strategies.
+To create and manage an Agile board.
+Team Members
+Student 1 – Team Leader
+Student 2 – Developer
+Student 3 – Documentation
 Tools Used
 GitHub
 Markdown
-Author
-
-chaitanya kakad
-
+Agile Board
+Branching Strategy
+Main Branch: Contains stable project files.
+Feature Branch: Used to develop individual features.
+Agile Board Columns
+Backlog
+To Do
+In Progress
+Review
+Done
+Project Features
+Student Registration
+Student Details
+View Student Records
+Manage Student Information
 Conclusion
 
-This is my first step towards learning GitHub.
+This assignment helps us understand Agile methodology, teamwork, GitHub repository management, and project collaboration.
