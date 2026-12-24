@@ -45,3 +45,20 @@ Manage Student Information
 Conclusion
 
 This assignment helps us understand Agile methodology, teamwork, GitHub repository management, and project collaboration.
+
+
+
+
+
+
+
+
+## Branching Strategy
+
+- main: Contains stable project files.
+- feature/student-management: Used for developing student management features.
+
+## Project Status
+
+Development in Progress.
+
